@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /arsenal-admin
+Disallow: /alcateia-admin
+Disallow: /meus-acessos
+Disallow: /sucesso
+
+Sitemap: https://arsenaldoprodutor.store/sitemap.xml
